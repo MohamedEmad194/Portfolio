@@ -220,4 +220,64 @@
   window.addEventListener('load', navmenuScrollspy);
   document.addEventListener('scroll', navmenuScrollspy);
 
+  /**
+   * Fetch and render GitHub repositories into #github-projects
+   */
+  async function loadGithubProjects() {
+    const container = document.querySelector('#github-projects');
+    if (!container) return;
+
+    const username = container.getAttribute('data-github-user');
+    const maxItemsAttr = container.getAttribute('data-max-items');
+    const maxItems = maxItemsAttr ? parseInt(maxItemsAttr, 10) : 9;
+    if (!username) return;
+
+    container.innerHTML = '<div class="col-12 text-center">Loading projects...</div>';
+    try {
+      const res = await fetch(`https://api.github.com/users/${username}/repos?per_page=100&sort=updated`);
+      if (!res.ok) throw new Error('Failed to fetch GitHub repos');
+      const repos = await res.json();
+
+      const shown = repos
+        .filter(r => !r.fork)
+        .slice(0, maxItems);
+
+      if (shown.length === 0) {
+        container.innerHTML = '<div class="col-12 text-center">No repositories found.</div>';
+        return;
+      }
+
+      const html = shown.map(repo => {
+        const description = repo.description ? repo.description : '';
+        const language = repo.language ? repo.language : '';
+        const stars = repo.stargazers_count ?? 0;
+        const forks = repo.forks_count ?? 0;
+        return `
+          <div class="col-lg-4 col-md-6">
+            <div class="portfolio-content h-100">
+              <div class="p-4 border rounded-3 bg-white h-100 d-flex flex-column">
+                <h4 class="mb-2">${repo.name}</h4>
+                <p class="flex-grow-1 mb-3">${description}</p>
+                <div class="d-flex align-items-center justify-content-between small text-muted mb-3">
+                  <span>${language}</span>
+                  <span><i class="bi bi-star"></i> ${stars}</span>
+                  <span><i class="bi bi-git"></i> ${forks}</span>
+                </div>
+                <div class="mt-auto d-flex gap-2">
+                  <a class="btn btn-sm btn-primary" href="${repo.html_url}" target="_blank" rel="noopener">GitHub</a>
+                  ${repo.homepage ? `<a class=\"btn btn-sm btn-outline-secondary\" href=\"${repo.homepage}\" target=\"_blank\" rel=\"noopener\">Live</a>` : ''}
+                </div>
+              </div>
+            </div>
+          </div>`;
+      }).join('');
+
+      container.innerHTML = html;
+    } catch (e) {
+      container.innerHTML = '<div class="col-12 text-center text-danger">Error loading projects.</div>';
+    }
+  }
+
+  window.addEventListener('load', loadGithubProjects);
+
 })();
