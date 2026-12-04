@@ -1,7 +1,7 @@
 # Mohamed Emad Brkawy — Portfolio
 
 Static personal portfolio (HTML / CSS / JS). No build step required.
-Live at: https://mohamedemad-olive-phi-16.vercel.app/
+Live at:https://mohamedemad72.vercel.app/
 
 ## Run locally
 
