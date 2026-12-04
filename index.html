@@ -1,534 +1,396 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Mohamed Emad - Software Engineer & Backend Developer</title>
-  <meta content="Experienced Software Engineer specializing in Backend Development, Web Applications, and Software Solutions" name="description">
-  <meta content="software engineer, backend developer, web developer, full stack, Egypt, Mohamed Emad, programming" name="keywords">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: iPortfolio
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Updated: Jun 29 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohamed Emad Brkawy — Junior Full Stack Developer (.NET + React) | AI Agents & Automation" />
+  <meta name="author" content="Mohamed Emad Brkawy" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mohamed Emad Brkawy | Junior Full Stack Developer (.NET + React)" />
+  <meta property="og:description" content="Junior Full Stack Developer (.NET + React) | AI Agents & Automation — Projects, experience and certifications." />
+  <meta property="og:url" content="https://mohamedemad72.vercel.app/" />
+  <meta property="og:image" content="https://mohamedemad72.vercel.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Mohamed Emad Brkawy | Junior Full Stack Developer (.NET + React)</title>
+  <script>
+    (() => {
+      const key = "me-theme";
+      const saved = localStorage.getItem(key);
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = saved === "light" || saved === "dark" ? saved : prefersDark ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
+<body>
+  <div id="top" tabindex="-1"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<body class="index-page">
-
-  <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-
-    <div class="profile-img">
-      <img src="assets/img/WhatsApp Image 2025-02-14 at 20.41.09_094cca42.jpg" alt="" class="img-fluid rounded-circle">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Mohamed Emad — home">ME</a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" data-theme-toggle>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+            <path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
-
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <!-- Uncomment the line below if you also wish to use an image logo -->
-      <!-- <img src="assets/img/logo.png" alt=""> -->
-      <h1 class="sitename">Mohamed Emad</h1>
-    </a>
-
-    <div class="social-links text-center">
-      <a href="https://www.facebook.com/profile.php?id=100033253849237&mibextid=ZbWKwL" class="facebook"><i class="bi bi-facebook"></i></a>
-      <a href="https://x.com/BrkawyEmad64350?t=rUqdNCZ_w50vsiBDz-JukQ&s=09" class="twitter"><i class="bi bi-twitter-x"></i></a>
-      <a href="https://www.instagram.com/mohammedemad5926?igsh=cWF0M2Fqb3c1MzZ6" class="instagram"><i class="bi bi-instagram"></i></a>
-      <a href="https://www.linkedin.com/in/mohamed-emad-brkawy-397ba3309?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="linkedin"><i class="bi bi-linkedin"></i></a>
-    </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
-        <li><a href="#projects"><i class="bi bi-github navicon"></i> Projects</a></li>
-        <!-- <li class="dropdown"><a href="#"><i class="bi bi-menu-button navicon"></i> <span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-          <ul>
-            <li><a href="#">Dropdown 1</a></li>
-            <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-              <ul>
-                <li><a href="#">Deep Dropdown 1</a></li>
-                <li><a href="#">Deep Dropdown 2</a></li>
-                <li><a href="#">Deep Dropdown 3</a></li>
-                <li><a href="#">Deep Dropdown 4</a></li>
-                <li><a href="#">Deep Dropdown 5</a></li>
-              </ul>
-            </li>
-            <li><a href="#">Dropdown 2</a></li>
-            <li><a href="#">Dropdown 3</a></li>
-            <li><a href="#">Dropdown 4</a></li>
-          </ul>
-        </li> -->
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-      </ul>
-    </nav>
-
   </header>
 
-  <main class="main">
-
-    <!-- Hero Section -->
-    <section id="hero" class="hero section dark-background">
-
-      <img src="assets/img/WhatsApp Image 2025-01-20 at 23.39.07_126a7e47.jpg" alt="" data-aos="fade-in" class="">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <h2>Mohamed Emad</h2>
-        <p>I'm <span class="typed" data-typed-items="Backend Engineer, Software Developer, System Architect, API Developer"></span></p>
-      </div>
-
-    </section><!-- /Hero Section -->
-
-    <!-- About Section -->
-    <section id="about" class="about section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>About</h2>
-        <p>I am a results-driven Software Engineer with expertise in backend development and a strong foundation in modern web technologies. My focus is on building scalable, efficient, and maintainable solutions that drive business value.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4">
-            <img src="assets/img/WhatsApp Image 2025-01-20 at 23.39.07_126a7e47.jpg" class="img-fluid" alt="Mohamed Emad - Software Engineer">
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow reveal">Al-Qanater, Qalyubia, Egypt</p>
+          <h1 id="hero-name" class="reveal">Mohamed Emad Brkawy</h1>
+          <p class="hero-title reveal">Junior Full Stack Developer (.NET + React) | AI Agents &amp; Automation</p>
+          <p class="hero-summary reveal">
+            Building scalable web apps with ASP.NET Core, React, and clean architecture — with a focus on AI agent workflows using n8n.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="assets/Mohamed-Emad-CV.pdf" download="Mohamed-Emad-CV.pdf">Download CV</a>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
           </div>
-          <div class="col-lg-8 content">
-            <h2>Backend Engineer &amp; Software Developer</h2>
-            <p class="fst-italic py-3">
-              With a strong foundation in software engineering principles and a passion for clean code, I specialize in:
+        </div>
+        <figure class="hero-photo reveal">
+          <img
+            class="hero-photo-img"
+            src="assets/mohamed-emad.png"
+            alt="Mohamed Emad Brkawy in a formal suit"
+            width="405"
+            height="1110"
+            fetchpriority="high"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container narrow">
+        <p class="section-label reveal">About</p>
+        <h2 id="about-heading" class="reveal">Focused on clean systems that ship.</h2>
+        <p class="about-text reveal">
+          Junior full-stack developer specialising in ASP.NET Core and React. Builds scalable web applications with clean architecture, RESTful APIs and responsive interfaces, with a focus on AI Agents &amp; Automation using n8n.
+        </p>
+        <ul class="about-meta reveal">
+          <li><span>Education</span> Bachelor of Computer Science, Higher Technological Institute — Graduated 2026, GPA 3.02</li>
+          <li><span>Languages</span> Arabic (Native), English (Very Good)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label reveal">Skills</p>
+          <h2 id="skills-heading" class="reveal">What I work with</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-group reveal">
+            <h3>Backend</h3>
+            <ul>
+              <li>C#</li>
+              <li>ASP.NET Core</li>
+              <li>Web API</li>
+              <li>MVC</li>
+              <li>Entity Framework Core</li>
+              <li>REST</li>
+              <li>JWT</li>
+              <li>LINQ</li>
+            </ul>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Frontend</h3>
+            <ul>
+              <li>React (TypeScript)</li>
+              <li>JavaScript</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Bootstrap</li>
+              <li>Redux</li>
+              <li>React Router</li>
+            </ul>
+          </article>
+          <article class="skill-group reveal">
+            <h3>AI Agents &amp; Automation</h3>
+            <ul>
+              <li>Agentic AI workflows with n8n (no-code)</li>
+              <li>Connecting APIs, LLMs and business tools</li>
+            </ul>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Databases</h3>
+            <ul>
+              <li>SQL Server</li>
+              <li>T-SQL</li>
+              <li>Relational Modeling</li>
+              <li>Query Optimization</li>
+            </ul>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Data &amp; Cloud <span class="skill-note">(secondary)</span></h3>
+            <ul>
+              <li>Python</li>
+              <li>ETL Pipelines</li>
+              <li>Data Modeling</li>
+              <li>SQL Analytics</li>
+              <li>AWS</li>
+              <li>Azure</li>
+              <li>Google Cloud Platform</li>
+            </ul>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Tools</h3>
+            <ul>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Linux</li>
+              <li>C++</li>
+              <li>n8n</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label reveal">Projects</p>
+          <h2 id="projects-heading" class="reveal">Selected work</h2>
+        </div>
+
+        <article class="project featured reveal">
+          <div class="project-top">
+            <span class="project-badge">Featured</span>
+            <h3>Hospital Management System</h3>
+          </div>
+          <p>
+            Hospital platform with an AI module for classification and segmentation of medical X-ray images, backed by a scalable database for patient records, imaging and day-to-day operations.
+          </p>
+          <ul class="tech-list" aria-label="Tech stack">
+            <li>ASP.NET Core Web API</li>
+            <li>React</li>
+            <li>SQL Server</li>
+            <li>AI / Python</li>
+          </ul>
+          <a class="project-link" href="https://github.com/MohamedEmad194/Hospital-Management-System" target="_blank" rel="noopener noreferrer">
+            View on GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </article>
+
+        <div class="projects-list">
+          <article class="project reveal">
+            <h3>Talabat Clone — Food Delivery Platform</h3>
+            <p>
+              Full-stack delivery system with a React SPA and ASP.NET Core API covering ordering, restaurants and authentication, with clean architecture and responsive UI.
             </p>
-            <div class="row mb-4">
-              <div class="col-lg-12">
-                <ul>
-                  <li><i class="bi bi-check-circle"></i> Developing robust backend systems and RESTful APIs</li>
-                  <li><i class="bi bi-check-circle"></i> Database design and optimization</li>
-                  <li><i class="bi bi-check-circle"></i> System architecture and scalable solutions</li>
-                  <li><i class="bi bi-check-circle"></i> Performance optimization and code quality</li>
-                </ul>
-              </div>
-            </div>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Experience:</strong> <span>2+ years</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>www.mohamedemad.dev</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+20 01023298859</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Location:</strong> <span>Qalubia, Egypt</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Bachelor of Computer Science</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>mohamedemadbrkawy@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Availability:</strong> <span>Open to Opportunities</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Languages:</strong> <span>Arabic (Native), English (Professional)</span></li>
-                </ul>
-              </div>
-            </div>
-          </div>
+            <ul class="tech-list" aria-label="Tech stack">
+              <li>ASP.NET Core Web API</li>
+              <li>React</li>
+              <li>SQL Server</li>
+              <li>JWT</li>
+            </ul>
+            <a class="project-link" href="https://github.com/MohamedEmad194/TalabatSystem" target="_blank" rel="noopener noreferrer">
+              View on GitHub
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="project reveal">
+            <h3>Restaurant Management System</h3>
+            <p>
+              Complete restaurant platform with a React dashboard and .NET REST API, normalised database and secure API design.
+            </p>
+            <ul class="tech-list" aria-label="Tech stack">
+              <li>ASP.NET Core Web API</li>
+              <li>React</li>
+              <li>SQL Server</li>
+            </ul>
+            <a class="project-link" href="https://github.com/MohamedEmad194/RestaurantManagementSystem" target="_blank" rel="noopener noreferrer">
+              View on GitHub
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="project reveal">
+            <h3>Online Shopping Web API</h3>
+            <p>
+              RESTful e-commerce API with authentication, product listing, cart and order processing, built with clean architecture patterns.
+            </p>
+            <ul class="tech-list" aria-label="Tech stack">
+              <li>ASP.NET Web API</li>
+              <li>Entity Framework Core</li>
+              <li>SQL Server</li>
+            </ul>
+            <a class="project-link" href="https://github.com/MohamedEmad194/ECommerceShop" target="_blank" rel="noopener noreferrer">
+              View on GitHub
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
         </div>
-
       </div>
+    </section>
 
-    </section><!-- /About Section -->
-
-    <!-- Stats Section -->
-    <section id="stats" class="stats section">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-3 col-md-6">
-            <div class="stats-item">
-              <i class="bi bi-code-square"></i>
-              <span data-purecounter-start="0" data-purecounter-end="15" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Completed Projects</strong></p>
-            </div>
-          </div><!-- End Stats Item -->
-
-          <div class="col-lg-3 col-md-6">
-            <div class="stats-item">
-              <i class="bi bi-award"></i>
-              <span data-purecounter-start="0" data-purecounter-end="5" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Certifications</strong></p>
-            </div>
-          </div><!-- End Stats Item -->
-
-          <div class="col-lg-3 col-md-6">
-            <div class="stats-item">
-              <i class="bi bi-git"></i>
-              <span data-purecounter-start="0" data-purecounter-end="200" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Code Contributions</strong></p>
-            </div>
-          </div><!-- End Stats Item -->
-
-          <div class="col-lg-3 col-md-6">
-            <div class="stats-item">
-              <i class="bi bi-stars"></i>
-              <span data-purecounter-start="0" data-purecounter-end="8" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Technologies Mastered</strong></p>
-            </div>
-          </div><!-- End Stats Item -->
-
-        </div>
-
-      </div>
-
-    </section><!-- /Stats Section -->
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills section light-background">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Skills</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row skills-content skills-animation">
-
-          <div class="col-lg-6">
-
-            <div class="progress">
-              <span class="skill"><span>HTML</span> <i class="val">100%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>CSS</span> <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>JavaScript</span> <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-          </div>
-
-          <div class="col-lg-6">
-
-            <div class="progress">
-              <span class="skill"><span>C#</span> <i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>Asp.Net</span> <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-            <div class="progress">
-              <span class="skill"><span>Database</span> <i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div><!-- End Skills Item -->
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section><!-- /Skills Section -->
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Resume</h2>
-        <p>  My name is Mohamed Emad, and I am a dedicated back-end programming engineer. With a strong passion for developing efficient and scalable applications, I specialize in creating robust server-side solutions. I continuously strive to enhance my skills and stay updated with the latest technologies in the field
-          .</p>
-      </div><!-- End Section Title -->
-
+    <section class="section experience" id="experience" aria-labelledby="experience-heading">
       <div class="container">
-
-        <div class="row">
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Summary</h3>
-
-            <div class="resume-item pb-0">
-              <h4>Mohamed Emad</h4>
-              <p><em>I have two years of experience in both back-end and front-end development. Throughout my career, I have worked on numerous projects, gaining extensive hands-on experience in building and optimizing web applications.</em></p>
-              <ul>
-                <li>Alqanatir,Qalyubiyah,Egypt</li>
-                <li>(+20) 01023298859</li>
-                <li>mohamedemadbrkawy.@gmail.com</li>
-              </ul>
-            </div><!-- Edn Resume Item -->
-
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Bachelor of Computer Secience </h4>
-              <h5>2022 - 2026</h5>
-              <p><em>The Higher Technological Institute</em></p>
-            </div><!-- Edn Resume Item -->
-
-            <!-- <div class="resume-item">
-              <h4>Bachelor of Computer Secience  </h4>
-              <h5>2022 - 2026</h5>
-              <p><em>Rochester Institute of Technology, Rochester, NY</em></p>
-              <p>Quia nobis sequi est occaecati aut. Repudiandae et iusto quae reiciendis et quis Eius vel ratione eius unde vitae rerum voluptates asperiores voluptatem Earum molestiae consequatur neque etlon sader mart dila</p>
-            </div>Edn Resume Item -->
-
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>Junior Software Engineer</h4>
-              <h5>2024 - Present</h5>
-              <ul>
-                <li>Lead in the design, development, and implementation of the graphic, layout, and production communication materials</li>
-                <li>Delegate tasks to the 7 members of the design team and provide counsel on all aspects of the project. </li>
-                <li>Supervise the assessment of all graphic materials in order to ensure quality and accuracy of the design</li>
-                <li>Oversee the efficient use of production project budgets ranging from $2,000 - $3,000</li>
-              </ul>
-            </div><!-- Edn Resume Item -->
-
-            <div class="resume-item">
-              <h4>Backend.Net</h4>
-              <h5>2024 - Present</h5>
-              <ul>
-                <li>Developed numerous marketing programs (logos, brochures,infographics, presentations, and advertisements).</li>
-                <li>Managed up to 5 projects or tasks at a given time while under pressure</li>
-                <li>Recommended and consulted with clients on the most appropriate graphic design</li>
-                <li>Created 4+ design presentations and proposals a month for clients and account managers</li>
-              </ul>
-            </div><!-- Edn Resume Item -->
-
-          </div>
-
+        <div class="section-head">
+          <p class="section-label reveal">Experience</p>
+          <h2 id="experience-heading" class="reveal">Training &amp; internships</h2>
         </div>
-
-      </div>
-
-    </section><!-- /Resume Section -->
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section light-background">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Portfolio</h2>
-        <p>Showcasing my latest projects and applications built with modern technologies and best practices in software development. Each project demonstrates my expertise in backend development, API design, and full-stack solutions.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-            <li data-filter="*" class="filter-active">All</li>
-            <li data-filter=".filter-backend">Backend</li>
-            <li data-filter=".filter-frontend">Frontend</li>
-            <li data-filter=".filter-fullstack">Full Stack</li>
-            <li data-filter=".filter-api">APIs</li>
-          </ul><!-- End Portfolio Filters -->
-
-          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
-          </div><!-- End Portfolio Container -->
-
-        </div>
-
-      </div>
-
-    </section><!-- /Portfolio Section -->
-
-    <!-- Projects Section (GitHub) -->
-    <section id="projects" class="section light-background">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Projects</h2>
-        <p>Repositories pulled automatically from my GitHub profile.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        
-        <div id="github-projects" class="row gy-4" data-github-user="MohamedEmad194" data-max-items="9"></div>
-      </div>
-
-    </section><!-- /Projects Section -->
-
- 
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-5">
-
-            <div class="info-wrap">
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-                <i class="bi bi-geo-alt flex-shrink-0"></i>
-                <div>
-                  <h3>Address</h3>
-                  <p>Alqanatir,Qalyubiyah,Egypt</p>
-                </div>
-              </div><!-- End Info Item -->
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
-                <i class="bi bi-telephone flex-shrink-0"></i>
-                <div>
-                  <h3>Call Us</h3>
-                  <p>+20 01023298859</p>
-                </div>
-              </div><!-- End Info Item -->
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-                <i class="bi bi-envelope flex-shrink-0"></i>
-                <div>
-                  <h3>Email Us</h3>
-                  <p>mohamedemadbrkawy@gmail.com</p>
-                </div>
-              </div><!-- End Info Item -->
-
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55077.99873815705!2d31.098844899999998!3d30.1800297!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145837a9df6e2c31%3A0x52b211dd135b9644!2sAl%20Qanater%20Al%20Khayreyah%2C%20Al%20Qanatir%20Al%20Khayreyah%2C%20Al%20Qalyubia%20Governorate!5e0!3m2!1sen!2seg!4v1709595606494!5m2!1sen!2seg" frameborder="0" style="border:0; width: 100%; height: 270px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">2023–2024</p>
+              <h3>Arab Optics Company — Developer Intern (.NET &amp; React)</h3>
+              <p>
+                Built backend functionality and RESTful APIs with ASP.NET Core; improved performance through code refactoring and SQL query optimisation. Built dynamic, responsive interfaces with React and TypeScript, integrated with backend APIs for real-time data rendering.
+              </p>
             </div>
-          </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">2022–2023</p>
+              <h3>Route Academy — Full Stack Development Trainee</h3>
+              <p>
+                Intensive training in ASP.NET Core Web API, React, Entity Framework Core and SQL Server, with end-to-end full stack projects.
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">2024–2025</p>
+              <h3>ITI (Information Technology Institute) — Data Engineering Trainee</h3>
+              <p>
+                Training in Python, SQL, ETL pipelines and cloud platforms (AWS, Azure, GCP); built data pipelines and relational schemas for analytical workloads.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-          <div class="col-lg-7">
-            <form action="http://localhost:5080/api/contact" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-              <div class="row gy-4">
+    <section class="section certifications" id="certifications" aria-labelledby="certs-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label reveal">Certifications</p>
+          <h2 id="certs-heading" class="reveal">Credentials</h2>
+        </div>
+        <ul class="certs-list">
+          <li class="reveal">
+            <strong>ITI — Data Engineering</strong>
+            <span>162 hours · Jul–Aug 2025</span>
+          </li>
+          <li class="reveal">
+            <strong>Route — Back-end (.NET Core) Diploma</strong>
+            <span>Dec 2024</span>
+          </li>
+          <li class="reveal">
+            <strong>Arab Optics Company — Training Certificate (.NET &amp; React)</strong>
+            <span>2023–2024</span>
+          </li>
+       
+          <li class="reveal">
+            <strong>EG-24 Academy — Agentic AI Engineering with n8n</strong>
+            <span>32h 46m · Aug 2026</span>
+          </li>
+          <li class="reveal">
+            <strong>ITIDA Gigs — Freelance Training</strong>
+            <span>3 months</span>
+          </li>
+          <li class="reveal">
+            <strong>ITI Mahara-Tech</strong>
+            <span>Python Programming Basics · Database Fundamentals · Introduction to Databases · Ubuntu Linux Essentials · Jun 2025</span>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-                <div class="col-md-6">
-                  <label for="name-field" class="pb-2">Your Name</label>
-                  <input type="text" name="name" id="name-field" class="form-control" required="">
-                </div>
-
-                <div class="col-md-6">
-                  <label for="email-field" class="pb-2">Your Email</label>
-                  <input type="email" class="form-control" name="email" id="email-field" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <label for="subject-field" class="pb-2">Subject</label>
-                  <input type="text" class="form-control" name="subject" id="subject-field" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <label for="message-field" class="pb-2">Message</label>
-                  <textarea class="form-control" name="message" rows="10" id="message-field" required=""></textarea>
-                </div>
-
-                <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
-
-                  <button type="submit">Send Message</button>
-                </div>
-
-              </div>
-            </form>
-          </div><!-- End Contact Form -->
-
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="section-label reveal">Contact</p>
+          <h2 id="contact-heading" class="reveal">Let’s build something solid.</h2>
+          <p class="reveal">Reach out for roles, collaborations, or project discussions.</p>
+          <ul class="contact-links reveal">
+            <li>
+              <a href="mailto:mohamedemadbrkawy@gmail.com">mohamedemadbrkawy@gmail.com</a>
+            </li>
+            <li>
+              <a href="tel:+201023298859">+20 102 329 8859</a>
+            </li>
+            <li>
+              <a href="http://www.linkedin.com/in/mohamed-emad-397ba3309" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+            <li>
+              <a href="https://github.com/MohamedEmad194" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </li>
+          </ul>
         </div>
 
+        <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/mvkrpngp" method="POST">
+          <input type="hidden" name="_subject" value="Portfolio contact" />
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="contact-direct reveal">
+          <span>Prefer direct contact?</span>
+          <a class="btn btn-ghost" href="https://wa.me/201023298859" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="btn btn-ghost" href="tel:+201023298859">Call Me</a>
+          <button class="btn btn-ghost" type="button" data-copy-email="mohamedemadbrkawy@gmail.com">Copy Email</button>
+        </div>
       </div>
-
-    </section><!-- /Contact Section -->
-
+    </section>
   </main>
 
-  <footer id="footer" class="footer position-relative light-background">
-
-    <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1">Mohamed Emad Portfolio</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="credits">
-        Visit my portfolio: <a href="https://mohamed-emad-portfolio.netlify.app" target="_blank">mohamed-emad-portfolio.netlify.app</a>
-      </div>
-    
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Mohamed Emad Brkawy</p>
+      <a href="#top" data-back-to-top>Back to top</a>
     </div>
-
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-
-  <style>
-  .portfolio .portfolio-info .tech-stack {
-      margin: 10px 0;
-  }
-
-  .portfolio .portfolio-info .tech-stack .badge {
-      margin: 0 5px;
-      padding: 5px 10px;
-      font-size: 12px;
-  }
-  </style>
-
+  <script src="script.js"></script>
 </body>
-
 </html>
